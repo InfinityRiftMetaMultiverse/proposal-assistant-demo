@@ -1,0 +1,13 @@
+{
+  "name": "proposal-assistant-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sales proposal assistant",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve ."
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
